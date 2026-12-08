@@ -1,0 +1,8 @@
+project: savantenvs/klee
+target: klee_exec_tree
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/klee_exec_tree/testsuite
+cmds:
+  - cmd: /mayhem/klee-exec-tree tree-dot @@
+    timeout: 10

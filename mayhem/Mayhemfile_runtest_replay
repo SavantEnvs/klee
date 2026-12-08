@@ -1,0 +1,8 @@
+project: savantenvs/klee
+target: runtest_replay
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/runtest_replay/testsuite
+cmds:
+  - cmd: /mayhem/runtest_replay @@
+    timeout: 10

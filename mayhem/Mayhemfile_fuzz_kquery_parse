@@ -1,0 +1,9 @@
+project: savantenvs/klee
+target: fuzz_kquery_parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kquery_parse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kquery_parse
+    libfuzzer: true
+    timeout: 10

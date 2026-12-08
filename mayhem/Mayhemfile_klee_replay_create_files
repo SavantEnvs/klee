@@ -1,0 +1,8 @@
+project: savantenvs/klee
+target: klee_replay_create_files
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/klee_replay_create_files/testsuite
+cmds:
+  - cmd: /mayhem/klee_replay_create_files --create-files-only @@
+    timeout: 10

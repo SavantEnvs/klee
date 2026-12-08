@@ -1,0 +1,9 @@
+project: savantenvs/klee
+target: fuzz_kquery_eval
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kquery_eval/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kquery_eval
+    libfuzzer: true
+    timeout: 30

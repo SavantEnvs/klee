@@ -1,0 +1,9 @@
+project: savantenvs/klee
+target: fuzz_ktest
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ktest/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ktest -malloc_limit_mb=512 -rss_limit_mb=512
+    libfuzzer: true
+    timeout: 10
